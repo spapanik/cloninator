@@ -39,9 +39,9 @@ cloninator clone [-v] [-n]
 
 **Options**:
 
-| Option          | Description              |
-| --------------- | ------------------------ |
-| `-v, --verbose` | Increase verbosity level |
+| Option          | Description                                                                                     |
+| --------------- | ----------------------------------------------------------------------------------------------- |
+| `-v, --verbose` | Increase verbosity level                                                                        |
 | `-n, --dry-run` | Preview cloning, remotes, and post-checkout commands without changing files or running commands |
 
 **Exit Codes**:
@@ -88,12 +88,12 @@ cloninator generate -r NAME::PATH [NAME::PATH ...] [-v] [-s] [-n]
 
 **Options**:
 
-| Option          | Description              |
-| --------------- | ------------------------ |
-| `-v, --verbose` | Increase verbosity level |
-| `-r, --repo-groups` | Groups to scan as `NAME::PATH` (required) |
-| `-s, --split-groups` | Save each group to a separate file |
-| `-n, --dry-run` | Print proposed YAML without creating config files or directories; with `-s`, print separate YAML documents |
+| Option               | Description                                                                                                |
+| -------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `-v, --verbose`      | Increase verbosity level                                                                                   |
+| `-r, --repo-groups`  | Groups to scan as `NAME::PATH` (required)                                                                  |
+| `-s, --split-groups` | Save each group to a separate file                                                                         |
+| `-n, --dry-run`      | Print proposed YAML without creating config files or directories; with `-s`, print separate YAML documents |
 
 **Exit Codes**:
 
