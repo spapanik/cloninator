@@ -10,6 +10,8 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
 
 ### Added
 
+- Added the per-repository `/checkout_env_vars` setting to pass environment
+  variables to `git clone`.
 - Added `--dry-run` (`-n`) to `clone` and `generate` to preview changes without
   modifying files or running post-checkout commands
 
