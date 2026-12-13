@@ -91,7 +91,7 @@ the repository and error with 🔴, stops processing, and exits with status code
 [tests_badge]: https://github.com/spapanik/cloninator/actions/workflows/tests.yml/badge.svg
 [tests_url]: https://github.com/spapanik/cloninator/actions/workflows/tests.yml
 [licence_badge]: https://img.shields.io/pypi/l/cloninator
-[licence_url]: license.md
+[licence_url]: LICENSE.md
 [codecov_badge]: https://codecov.io/github/spapanik/cloninator/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/cloninator
 [readthedocs_badge]: https://app.readthedocs.org/projects/cloninator/badge/?version=latest
