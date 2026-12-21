@@ -2,10 +2,10 @@
 
 [![build][build_badge]][build_url]
 [![lint][lint_badge]][lint_url]
-[![tests][tests_badge]][tests_url]
+[![test][test_badge]][test_url]
+[![docs][docs_badge]][docs_url]
 [![license][licence_badge]][licence_url]
 [![codecov][codecov_badge]][codecov_url]
-[![readthedocs][readthedocs_badge]][readthedocs_url]
 [![pypi][pypi_badge]][pypi_url]
 [![downloads][pepy_badge]][pepy_url]
 [![build automation: yam][yam_badge]][yam_url]
@@ -88,14 +88,14 @@ See the [Usage Guide](usage.md) for detailed examples and workflows.
 [build_url]: https://github.com/spapanik/cloninator/actions/workflows/build.yml
 [lint_badge]: https://github.com/spapanik/cloninator/actions/workflows/lint.yml/badge.svg
 [lint_url]: https://github.com/spapanik/cloninator/actions/workflows/lint.yml
-[tests_badge]: https://github.com/spapanik/cloninator/actions/workflows/tests.yml/badge.svg
-[tests_url]: https://github.com/spapanik/cloninator/actions/workflows/tests.yml
+[test_badge]: https://github.com/spapanik/cloninator/actions/workflows/test.yml/badge.svg
+[test_url]: https://github.com/spapanik/cloninator/actions/workflows/test.yml
+[docs_badge]: https://github.com/spapanik/cloninator/actions/workflows/pages.yml/badge.svg
+[docs_url]: https://github.com/spapanik/cloninator/actions/workflows/pages.yml
 [licence_badge]: https://img.shields.io/pypi/l/cloninator
 [licence_url]: https://cloninator.readthedocs.io/en/stable/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/cloninator/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/cloninator
-[readthedocs_badge]: https://app.readthedocs.org/projects/cloninator/badge/?version=latest
-[readthedocs_url]: https://cloninator.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/cloninator
 [pypi_url]: https://pypi.org/project/cloninator
 [pepy_badge]: https://pepy.tech/badge/cloninator
