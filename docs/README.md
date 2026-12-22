@@ -82,7 +82,7 @@ See the [Usage Guide](usage.md) for detailed examples and workflows.
 - [Usage Guide](usage.md)
 - [Changelog](CHANGELOG.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
-- [License](LICENSE.md)
+- [License](https://spapanik.github.io/cloninator/LICENSE/)
 
 [build_badge]: https://github.com/spapanik/cloninator/actions/workflows/build.yml/badge.svg
 [build_url]: https://github.com/spapanik/cloninator/actions/workflows/build.yml
@@ -93,7 +93,7 @@ See the [Usage Guide](usage.md) for detailed examples and workflows.
 [docs_badge]: https://github.com/spapanik/cloninator/actions/workflows/pages.yml/badge.svg
 [docs_url]: https://github.com/spapanik/cloninator/actions/workflows/pages.yml
 [licence_badge]: https://img.shields.io/pypi/l/cloninator
-[licence_url]: https://cloninator.readthedocs.io/en/stable/LICENSE/
+[licence_url]: https://spapanik.github.io/cloninator/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/cloninator/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/cloninator
 [pypi_badge]: https://img.shields.io/pypi/v/cloninator
@@ -104,5 +104,5 @@ See the [Usage Guide](usage.md) for detailed examples and workflows.
 [yam_url]: https://github.com/spapanik/yamk
 [ruff_badge]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/charliermarsh/ruff/main/assets/badge/v1.json
 [ruff_url]: https://github.com/charliermarsh/ruff
-[Documentation]: https://cloninator.readthedocs.io/en/stable/
-[Changelog]: https://cloninator.readthedocs.io/en/stable/CHANGELOG/
+[Documentation]: https://spapanik.github.io/cloninator/
+[Changelog]: https://spapanik.github.io/cloninator/CHANGELOG/
