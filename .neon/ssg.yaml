@@ -1,8 +1,8 @@
 site:
   name: cloninator
-  description: A CLI tool to manage Git repositories through YAML configuration
+  url: https://spapanik.github.io/cloninator/
   author: Stephanos Kuma
-  copyright: Copyright © 2024 Stephanos Kuma
+  copyright: "© 2026 Stephanos Kuma"
 
 content:
   include:
@@ -29,8 +29,7 @@ content:
         - Code of Conduct: CODE_OF_CONDUCT.md
 
 repo:
-  url: https://github.com/spapanik/cloninator
-  name: spapanik/cloninator
+  url: https://github.com/spapanik/cloninator/
   branch: main
   edit_path: docs/
 
@@ -41,16 +40,11 @@ theme:
     repo: github
 
   features:
-    - code.annotate
     - code.copy
     - nav.breadcrumbs
     - nav.index_pages
     - nav.back_to_top
     - nav.tracking
-    - nav.instant
-    - nav.instant_progress
     - toc.follow
     - search
-    - search.suggest
-    - search.share
     - content.tooltips
