@@ -56,7 +56,8 @@ class CliArgs:
         clone_subcommand = None
         generate_subcommand = None
 
-        match args.subcommand:
+        # argparse restricts CLI subcommands; callers may also pass a Namespace.
+        match args.subcommand:  # ty: ignore[non-exhaustive-match]
             case "clone":
                 clone_subcommand = CloneCliArgs.from_args(args)
             case "generate":
